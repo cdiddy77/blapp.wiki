@@ -1,2 +1,31 @@
 Here is a list of very rough specs (1-pagers) for the hackathon:
 
+[Sound support](https://github.com/cdiddy77/blapp/wiki/*spec*-Block-for-playing-sound,-from-URL-or-asset)
+
+[Fargo Study Assessment](https://github.com/cdiddy77/blapp/wiki/*spec*-Develop-and-test-Fargo-assessment)
+
+[Fargo Study Curriculum](https://github.com/cdiddy77/blapp/wiki/*spec*-Develop-and-test-Fargo-curriculum)
+
+[Intro Video Library](https://github.com/cdiddy77/blapp/wiki/*spec*-intro-videos-for-selected-topics:-styles,-layout,-sprites,-etc.)
+
+[Asset Management](https://github.com/cdiddy77/blapp/wiki/*spec*-Mechanism-to-upload-and-access-media-assets-(images,-audio,-video))
+
+[Samples Library](https://github.com/cdiddy77/blapp/wiki/*spec*-Samples-library)
+
+[Cloud Project Storage](https://github.com/cdiddy77/blapp/wiki/*spec*-save-and-load-projects-from-per-user-cloud-storage)
+
+[Block documentation : Tooltips, Help page, samples](https://github.com/cdiddy77/blapp/wiki/*spec*-Tooltips,-help-page,-samples-for-all-blocks)
+
+[Canvas Block](https://github.com/cdiddy77/blapp/wiki/*spec*-UI-block-for-drawable-canvas)
+
+[Video Block](https://github.com/cdiddy77/blapp/wiki/*spec*-UI-block-for-video-player)
+
+[Screen Block and Screen Navigation Block](https://github.com/cdiddy77/blapp/wiki/*spec*-UI-blocks-for-different-pages-screens-and-navigating-between-them)
+
+[Various UI Blocks](https://github.com/cdiddy77/blapp/wiki/*spec*-UI-blocks-for-modal-dialog,-combobox,-checkbox)
+
+[UI Makeover](https://github.com/cdiddy77/blapp/wiki/*spec*-UI-makeover-for-website-and-app)
+
+[User Authentication](https://github.com/cdiddy77/blapp/wiki/*spec*-User-authentication-via-popular-auth-(MSA,-Google,-FB,-Twitter))
+
+[Teachable Worked Examples](https://github.com/cdiddy77/blapp/wiki/*spec*-worked-examples-with-assignment-description-(suitable-for-teaching))
