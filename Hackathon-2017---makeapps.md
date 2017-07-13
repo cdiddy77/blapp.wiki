@@ -1,5 +1,9 @@
 Here is a list of very rough specs (1-pagers) for the hackathon:
 
+[Publish/Share app](https://github.com/cdiddy77/blapp/wiki/*spec*-Support-for-Sharing-Publishing-app)
+
+[Pairable Web URL](https://github.com/cdiddy77/blapp/wiki/*spec*-Support-for-pairing-sharing-to-mobile-friendly-web-URL)
+
 [Sound support](https://github.com/cdiddy77/blapp/wiki/*spec*-Block-for-playing-sound,-from-URL-or-asset)
 
 [Fargo Study Assessment](https://github.com/cdiddy77/blapp/wiki/*spec*-Develop-and-test-Fargo-assessment)
