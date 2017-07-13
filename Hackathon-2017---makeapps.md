@@ -13,6 +13,10 @@ Here is a list of very rough specs (1-pagers) for the hackathon:
 
 [Various UI Blocks](https://github.com/cdiddy77/blapp/wiki/*spec*-UI-blocks-for-modal-dialog,-combobox,-checkbox)
 
+[Camera and Photos Blocks](https://github.com/cdiddy77/blapp/wiki/*spec*-Blocks-for-Access-to-camera-and-photos)
+
+[Bluetooth and Accelerometer Blocks](https://github.com/cdiddy77/blapp/wiki/*spec*-Bluetooth-and-Accelerometer-support-blocks)
+
 ## Education Content
 [Fargo Study Assessment](https://github.com/cdiddy77/blapp/wiki/*spec*-Develop-and-test-Fargo-assessment)
 
