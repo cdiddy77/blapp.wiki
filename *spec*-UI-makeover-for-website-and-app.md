@@ -24,3 +24,5 @@ Provide a main UI that has three components:
 ### Other/misc
 
 It would be nice to have a non-default color scheme. You should try to confine your changes to their theming mechanism, which Richard mentioned and I am led to believe is based on Semantic UI. Follow up with Richard for details.
+
+/public/favicon.ico is the icon that shows up when you bookmark a page. Right now it is the React web default icon. Would be nice to have a real one.
