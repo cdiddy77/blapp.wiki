@@ -51,6 +51,7 @@ client/shared/src/util/uiApi.ts:
         // do whatever the block does
     }
 ```
+
 Having created the definition and the implementation, you are now ready to test your new block. In the top level (blapp) directory:
 ```
 \blapp> npm run build-pxt
